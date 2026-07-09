@@ -136,6 +136,15 @@ public partial class @ActionMap: IInputActionCollection2, IDisposable
                     ""processors"": """",
                     ""interactions"": ""Hold"",
                     ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""Sprint"",
+                    ""type"": ""Button"",
+                    ""id"": ""f666b4a8-4a8c-478e-8f17-066159a5cd1d"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
                 }
             ],
             ""bindings"": [
@@ -325,6 +334,17 @@ public partial class @ActionMap: IInputActionCollection2, IDisposable
                     ""action"": ""Move Up"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""3d3467de-e2b5-4d95-87a5-8755dfd97d89"",
+                    ""path"": ""<Keyboard>/q"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Sprint"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
                 }
             ]
         },
@@ -399,6 +419,7 @@ public partial class @ActionMap: IInputActionCollection2, IDisposable
         m_PlayerController_Pause = m_PlayerController.FindAction("Pause", throwIfNotFound: true);
         m_PlayerController_MoveDown = m_PlayerController.FindAction("Move Down", throwIfNotFound: true);
         m_PlayerController_MoveUp = m_PlayerController.FindAction("Move Up", throwIfNotFound: true);
+        m_PlayerController_Sprint = m_PlayerController.FindAction("Sprint", throwIfNotFound: true);
         // Camera Controls
         m_CameraControls = asset.FindActionMap("Camera Controls", throwIfNotFound: true);
         m_CameraControls_Zoom = m_CameraControls.FindAction("Zoom", throwIfNotFound: true);
@@ -488,6 +509,7 @@ public partial class @ActionMap: IInputActionCollection2, IDisposable
     private readonly InputAction m_PlayerController_Pause;
     private readonly InputAction m_PlayerController_MoveDown;
     private readonly InputAction m_PlayerController_MoveUp;
+    private readonly InputAction m_PlayerController_Sprint;
     /// <summary>
     /// Provides access to input actions defined in input action map "Player Controller".
     /// </summary>
@@ -519,6 +541,10 @@ public partial class @ActionMap: IInputActionCollection2, IDisposable
         /// Provides access to the underlying input action "PlayerController/MoveUp".
         /// </summary>
         public InputAction @MoveUp => m_Wrapper.m_PlayerController_MoveUp;
+        /// <summary>
+        /// Provides access to the underlying input action "PlayerController/Sprint".
+        /// </summary>
+        public InputAction @Sprint => m_Wrapper.m_PlayerController_Sprint;
         /// <summary>
         /// Provides access to the underlying input action map instance.
         /// </summary>
@@ -560,6 +586,9 @@ public partial class @ActionMap: IInputActionCollection2, IDisposable
             @MoveUp.started += instance.OnMoveUp;
             @MoveUp.performed += instance.OnMoveUp;
             @MoveUp.canceled += instance.OnMoveUp;
+            @Sprint.started += instance.OnSprint;
+            @Sprint.performed += instance.OnSprint;
+            @Sprint.canceled += instance.OnSprint;
         }
 
         /// <summary>
@@ -586,6 +615,9 @@ public partial class @ActionMap: IInputActionCollection2, IDisposable
             @MoveUp.started -= instance.OnMoveUp;
             @MoveUp.performed -= instance.OnMoveUp;
             @MoveUp.canceled -= instance.OnMoveUp;
+            @Sprint.started -= instance.OnSprint;
+            @Sprint.performed -= instance.OnSprint;
+            @Sprint.canceled -= instance.OnSprint;
         }
 
         /// <summary>
@@ -783,6 +815,13 @@ public partial class @ActionMap: IInputActionCollection2, IDisposable
         /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
         void OnMoveUp(InputAction.CallbackContext context);
+        /// <summary>
+        /// Method invoked when associated input action "Sprint" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// </summary>
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+        void OnSprint(InputAction.CallbackContext context);
     }
     /// <summary>
     /// Interface to implement callback methods for all input action callbacks associated with input actions defined by "Camera Controls" which allows adding and removing callbacks.

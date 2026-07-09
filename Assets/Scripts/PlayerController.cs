@@ -24,6 +24,9 @@ public class PlayerController : MonoBehaviour
    [SerializeField] private bool shouldFaceDirection;
    [SerializeField] private bool movingUp;
    [SerializeField] private bool movingDown;
+   [SerializeField] private float sprintSpeed;
+   [SerializeField] private float rotateSpeed;
+   [SerializeField] private float originalSpeed;
    private Vector3 inputMove;
    private float ogMoveSpeed;
 
@@ -44,6 +47,8 @@ public class PlayerController : MonoBehaviour
       actionMap.PlayerController.MoveUp.canceled += Handle_MoveUpCanceled;
       actionMap.PlayerController.MoveDown.performed += Handle_MoveDownPerformed;
       actionMap.PlayerController.MoveDown.canceled += Handle_MoveDownCanceled;
+      actionMap.PlayerController.Sprint.performed += Handle_SprintPerformed;
+      actionMap.PlayerController.Sprint.canceled += Handle_SprintCanceled;
    }
 
    private void OnDisable()
@@ -56,11 +61,20 @@ public class PlayerController : MonoBehaviour
       actionMap.PlayerController.MoveUp.canceled -= Handle_MoveUpCanceled;
       actionMap.PlayerController.MoveDown.performed -= Handle_MoveDownPerformed;
       actionMap.PlayerController.MoveDown.canceled -= Handle_MoveDownCanceled;
+      actionMap.PlayerController.Sprint.performed -= Handle_SprintPerformed;
+      actionMap.PlayerController.Sprint.canceled -= Handle_SprintCanceled;
    }
 
-   private void Start()
+   private void Handle_SprintPerformed(InputAction.CallbackContext obj)
    {
-      Cursor.lockState = CursorLockMode.Locked;
+      ogMoveSpeed = moveSpeed;
+      moveSpeed = sprintSpeed;
+      
+   }
+
+   private void Handle_SprintCanceled(InputAction.CallbackContext obj)
+   {
+      moveSpeed =  ogMoveSpeed;
    }
 
    private void Handle_MovePerformed(InputAction.CallbackContext obj)
@@ -94,6 +108,11 @@ public class PlayerController : MonoBehaviour
       movingDown = false;
    } 
 
+   private void Start()
+   {
+      Cursor.lockState = CursorLockMode.Locked;
+   }
+   
    private void Update()
    {
       //getting where camera is facing

@@ -20,11 +20,10 @@ public class PlayerController : MonoBehaviour
    [SerializeField] private float cameraAngle;
    
    [Header("movement variables")]
-   [SerializeField] private float originalSpeed;
    [SerializeField] private float moveSpeed;
-   [SerializeField] private float sprintSpeed;
-   [SerializeField] private float rotateSpeed;
    [SerializeField] private bool shouldFaceDirection;
+   [SerializeField] private bool movingUp;
+   [SerializeField] private bool movingDown;
    private Vector3 inputMove;
    private float ogMoveSpeed;
 
@@ -41,14 +40,22 @@ public class PlayerController : MonoBehaviour
 
       actionMap.PlayerController.Move.performed += Handle_MovePerformed;
       actionMap.PlayerController.Move.canceled += Handle_MoveCanceled;
+      actionMap.PlayerController.MoveUp.performed += Handle_MoveUpPerformed;
+      actionMap.PlayerController.MoveUp.canceled += Handle_MoveUpCanceled;
+      actionMap.PlayerController.MoveDown.performed += Handle_MoveDownPerformed;
+      actionMap.PlayerController.MoveDown.canceled += Handle_MoveDownCanceled;
    }
-   
+
    private void OnDisable()
    {
       actionMap.Disable();
 
       actionMap.PlayerController.Move.performed -= Handle_MovePerformed;
-      actionMap.PlayerController.Move.canceled -= Handle_MoveCanceled;
+      actionMap.PlayerController.Move.canceled -= Handle_MoveCanceled; 
+      actionMap.PlayerController.MoveUp.performed -= Handle_MoveUpPerformed;
+      actionMap.PlayerController.MoveUp.canceled -= Handle_MoveUpCanceled;
+      actionMap.PlayerController.MoveDown.performed -= Handle_MoveDownPerformed;
+      actionMap.PlayerController.MoveDown.canceled -= Handle_MoveDownCanceled;
    }
 
    private void Start()
@@ -65,6 +72,27 @@ public class PlayerController : MonoBehaviour
    {
       inputMove = Vector2.zero;
    }
+   
+   private void Handle_MoveUpPerformed(InputAction.CallbackContext obj)
+   {
+      movingUp = true;
+   }
+
+   private void Handle_MoveUpCanceled(InputAction.CallbackContext obj)
+   {
+      movingUp = false;
+   }
+
+   private void Handle_MoveDownPerformed(InputAction.CallbackContext obj)
+   {
+      movingDown = true;
+      
+   }
+
+   private void Handle_MoveDownCanceled(InputAction.CallbackContext obj)
+   {
+      movingDown = false;
+   } 
 
    private void Update()
    {
@@ -112,5 +140,14 @@ public class PlayerController : MonoBehaviour
          rb.MovePosition(rb.position += transform.forward * (moveDirection.magnitude * moveSpeed * Time.deltaTime));
       }
 
+      if (movingUp)
+      {
+         rb.MovePosition(rb.position + Vector3.up * (moveSpeed * Time.deltaTime));
+      }
+      else if (movingDown)
+      {
+         rb.MovePosition(rb.position + Vector3.down * (moveSpeed * Time.deltaTime));
+      }
+      
    }
 }

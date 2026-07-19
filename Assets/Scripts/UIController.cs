@@ -33,6 +33,8 @@ public class UIController : MonoBehaviour
 
     private void continueOnClicked()
     {
+        Debug.Log("clicked");
+        
         continueButton.visible = false;
         continueButton.SetEnabled(false);
         

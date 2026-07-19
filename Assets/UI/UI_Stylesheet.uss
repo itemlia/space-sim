@@ -8,7 +8,7 @@
 
 .standard-text {
     font-size: 25px;
-    -unity-font-definition: url("project://database/Library/unity%20default%20resources?fileID=10102&guid=0000000000000000e000000000000000&type=0#LegacyRuntime");
+    -unity-font-definition: url("project://database/Assets/UI/VCR_OSD_MONO_1.001.ttf?fileID=12800000&guid=7955b5522ef71cf42a87d8130ed962c7&type=3#VCR_OSD_MONO_1.001");
     -unity-font-style: bold;
     -unity-text-align: upper-left;
     -unity-text-outline-color: rgb(255, 255, 255);
@@ -16,7 +16,7 @@
 }
 
 .button {
-    -unity-font-definition: url("project://database/Assets/Other/lucida-sans/LSANS.TTF?fileID=12800000&guid=ecb818e03475f0746ba7f5a1ef4924f5&type=3#LSANS");
+    -unity-font-definition: url("project://database/Assets/UI/VCR_OSD_MONO_1.001.ttf?fileID=12800000&guid=7955b5522ef71cf42a87d8130ed962c7&type=3#VCR_OSD_MONO_1.001");
     -unity-text-align: upper-center;
     width: 15%;
     align-items: stretch;

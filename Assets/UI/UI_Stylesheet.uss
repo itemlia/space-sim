@@ -1,0 +1,44 @@
+:root {
+}
+
+.health-bar {
+    bottom: 2.5%;
+    left: auto;
+    right: auto;
+    justify-content: center;
+    align-items: stretch;
+    align-content: stretch;
+    align-self: center;
+    position: absolute;
+    transform-origin: left;
+    translate: 0 0;
+    scale: 1 1;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    width: 40%;
+    -unity-font-definition: url("project://database/Assets/Other/lucida-sans/LSANS.TTF?fileID=12800000&guid=ecb818e03475f0746ba7f5a1ef4924f5&type=3#LSANS");
+    -unity-font-style: bold;
+    font-size: 20px;
+    height: 5%;
+    min-height: auto;
+    max-height: none;
+    transition-duration: 2s;
+}
+
+.page {
+}
+
+.standard-text {
+    font-size: 25px;
+    -unity-font-definition: url("project://database/Assets/Other/lucida-sans/LSANS.TTF?fileID=12800000&guid=ecb818e03475f0746ba7f5a1ef4924f5&type=3#LSANS");
+    -unity-font-style: bold;
+    -unity-text-align: upper-left;
+}
+
+.button {
+    -unity-font-definition: url("project://database/Assets/Other/lucida-sans/LSANS.TTF?fileID=12800000&guid=ecb818e03475f0746ba7f5a1ef4924f5&type=3#LSANS");
+    -unity-text-align: upper-center;
+    width: 15%;
+    align-items: stretch;
+    align-self: center;
+}

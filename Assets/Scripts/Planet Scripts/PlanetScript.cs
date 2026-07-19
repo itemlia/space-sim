@@ -2,7 +2,7 @@ using System;
 using UnityEngine;
 using Random = UnityEngine.Random;
 
-public class Mercury : MonoBehaviour
+public class PlanetScript : MonoBehaviour
 {
     [Header("components")] 
     [SerializeField] private PlanetInfo infoSO;

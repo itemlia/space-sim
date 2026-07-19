@@ -670,6 +670,7 @@ GameObject:
   - component: {fileID: 474759031}
   - component: {fileID: 474759030}
   - component: {fileID: 474759034}
+  - component: {fileID: 474759035}
   m_Layer: 0
   m_Name: Venus
   m_TagString: Untagged
@@ -791,6 +792,20 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &474759035
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 474759029}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22028495ed24d914caa8e7f89dbe1f3d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlanetScript
+  infoSO: {fileID: 11400000, guid: 78198b9f3df2e454298b5513d91e02af, type: 2}
+  uiController: {fileID: 1228607620}
 --- !u!1 &503695281
 GameObject:
   m_ObjectHideFlags: 0
@@ -804,6 +819,7 @@ GameObject:
   - component: {fileID: 503695283}
   - component: {fileID: 503695282}
   - component: {fileID: 503695286}
+  - component: {fileID: 503695287}
   m_Layer: 0
   m_Name: Earth
   m_TagString: Untagged
@@ -925,6 +941,20 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &503695287
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 503695281}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22028495ed24d914caa8e7f89dbe1f3d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlanetScript
+  infoSO: {fileID: 11400000, guid: 8d0ef29cd8519d74fa88c73617679fcf, type: 2}
+  uiController: {fileID: 1228607620}
 --- !u!1 &548315177
 GameObject:
   m_ObjectHideFlags: 0
@@ -938,6 +968,7 @@ GameObject:
   - component: {fileID: 548315179}
   - component: {fileID: 548315178}
   - component: {fileID: 548315182}
+  - component: {fileID: 548315183}
   m_Layer: 0
   m_Name: Jupiter
   m_TagString: Untagged
@@ -1059,6 +1090,20 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 1
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &548315183
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 548315177}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22028495ed24d914caa8e7f89dbe1f3d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlanetScript
+  infoSO: {fileID: 11400000, guid: f0e2ceaa35981bf4397f7f2a459e4b01, type: 2}
+  uiController: {fileID: 1228607620}
 --- !u!1 &634568277
 GameObject:
   m_ObjectHideFlags: 0
@@ -1072,6 +1117,7 @@ GameObject:
   - component: {fileID: 634568279}
   - component: {fileID: 634568278}
   - component: {fileID: 634568282}
+  - component: {fileID: 634568283}
   m_Layer: 0
   m_Name: Uranus
   m_TagString: Untagged
@@ -1193,6 +1239,20 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 1
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &634568283
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 634568277}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22028495ed24d914caa8e7f89dbe1f3d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlanetScript
+  infoSO: {fileID: 11400000, guid: 00e77703f8a56bb44afd9f99d57f76e2, type: 2}
+  uiController: {fileID: 1228607620}
 --- !u!1 &773186608
 GameObject:
   m_ObjectHideFlags: 0
@@ -1206,6 +1266,7 @@ GameObject:
   - component: {fileID: 773186610}
   - component: {fileID: 773186609}
   - component: {fileID: 773186613}
+  - component: {fileID: 773186614}
   m_Layer: 0
   m_Name: Mars
   m_TagString: Untagged
@@ -1327,6 +1388,20 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 1
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &773186614
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 773186608}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22028495ed24d914caa8e7f89dbe1f3d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlanetScript
+  infoSO: {fileID: 11400000, guid: 7d16687ac36bb5647860010025705585, type: 2}
+  uiController: {fileID: 1228607620}
 --- !u!1 &829785490
 GameObject:
   m_ObjectHideFlags: 0
@@ -1750,6 +1825,7 @@ GameObject:
   - component: {fileID: 1388970022}
   - component: {fileID: 1388970021}
   - component: {fileID: 1388970025}
+  - component: {fileID: 1388970026}
   m_Layer: 0
   m_Name: Saturn
   m_TagString: Untagged
@@ -1871,6 +1947,20 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.49999997
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1388970026
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1388970020}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22028495ed24d914caa8e7f89dbe1f3d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlanetScript
+  infoSO: {fileID: 11400000, guid: f95602b0e6243aa449511bae2ed936c8, type: 2}
+  uiController: {fileID: 1228607620}
 --- !u!1 &1498328088
 GameObject:
   m_ObjectHideFlags: 0
@@ -2049,6 +2139,7 @@ GameObject:
   - component: {fileID: 1576397946}
   - component: {fileID: 1576397945}
   - component: {fileID: 1576397949}
+  - component: {fileID: 1576397950}
   m_Layer: 0
   m_Name: The Sun
   m_TagString: Untagged
@@ -2170,6 +2261,20 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 1
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1576397950
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1576397944}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22028495ed24d914caa8e7f89dbe1f3d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlanetScript
+  infoSO: {fileID: 11400000, guid: 253598baafb3ad046a466b2aea874867, type: 2}
+  uiController: {fileID: 1228607620}
 --- !u!1 &1908513729
 GameObject:
   m_ObjectHideFlags: 0
@@ -2215,6 +2320,7 @@ GameObject:
   - component: {fileID: 2078195067}
   - component: {fileID: 2078195066}
   - component: {fileID: 2078195070}
+  - component: {fileID: 2078195071}
   m_Layer: 0
   m_Name: Neptune
   m_TagString: Untagged
@@ -2336,6 +2442,20 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 1
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &2078195071
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2078195065}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22028495ed24d914caa8e7f89dbe1f3d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlanetScript
+  infoSO: {fileID: 11400000, guid: b0b9388f7b9d9a54f85978b0cd73c21d, type: 2}
+  uiController: {fileID: 1228607620}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

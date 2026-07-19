@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using Random = UnityEngine.Random;
 
 public class Mercury : MonoBehaviour
 {
@@ -11,12 +12,11 @@ public class Mercury : MonoBehaviour
     {
         uiController = GameObject.Find("UI").GetComponent<UIController>();
     }
+    
 
     private void OnTriggerEnter(Collider other)
     {
         uiController.setTitle(infoSO.name);
-        Debug.Log(infoSO.name);
-        uiController.setDesc(infoSO.planetFacts[1].factDescription);
-        Debug.Log(infoSO.planetFacts[1].factDescription);
+        uiController.setDesc(infoSO.planetFacts[Random.Range(0, infoSO.planetFacts.Count)].factDescription);
     }
 }

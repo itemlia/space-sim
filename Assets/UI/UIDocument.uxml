@@ -7,7 +7,7 @@
                 <ui:Label text="Label" name="name" style="flex-direction: row; align-items: stretch; align-self: center; align-content: stretch; justify-content: space-between; width: 100%; height: 60%; flex-wrap: nowrap; -unity-font-style: bold; font-size: 25px; color: rgb(255, 255, 255);"/>
                 <ui:Label text="Label" name="desc" class="standard-text" style="font-size: 20px; -unity-text-outline-color: rgb(0, 0, 0); -unity-text-outline-width: 0; color: rgb(255, 255, 255);"/>
             </ui:VisualElement>
-            <ui:Button text="continue" name="continue" class="button"/>
+            <ui:Button text="continue" name="continue" class="button" style="width: 30%; height: 20px; -unity-text-align: middle-center;"/>
         </ui:VisualElement>
     </ui:VisualElement>
 </ui:UXML>

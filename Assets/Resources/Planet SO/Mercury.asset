@@ -12,5 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 05b1589895c82824b8ab9f518443d63b, type: 3}
   m_Name: Mercury
   m_EditorClassIdentifier: Assembly-CSharp::PlanetInfo
-  planetName: 
-  planetFacts: []
+  planetName: Mercury
+  planetFacts:
+  - factNumber: 1
+    factDescription: 'Named after the Roman god of commerce, travel, and communication,
+      who''s Greek counterpart is Hermes. Hermes is also the god of theives. '
+  - factNumber: 2
+    factDescription: Shares a name with a metal most known for being liquid at room
+      temperature.

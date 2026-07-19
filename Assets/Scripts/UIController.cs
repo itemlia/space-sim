@@ -5,10 +5,11 @@ using Cursor = UnityEngine.Cursor;
 
 public class UIController : MonoBehaviour
 {
-    private UIDocument uiDoc;
+    [SerializeField] private UIDocument uiDoc;
     private VisualElement root;
     private VisualElement bottom;
-    private Label labelText;
+    private Label nameText;
+    private Label descText;
     private Button continueButton;
 
     [Header("variables")] 
@@ -18,10 +19,16 @@ public class UIController : MonoBehaviour
         uiDoc = GetComponent<UIDocument>();
         root = uiDoc.rootVisualElement;
         bottom = root.Q<VisualElement>("bottom");
-        labelText = root.Q<Label>("desc");
-        continueButton = root.Q<Button>("continueButton");
+        nameText = root.Q<Label>("name");
+        descText = root.Q<Label>("desc");
+        continueButton = root.Q<Button>("continue");
 
         continueButton.clicked += continueOnClicked;
+    }
+
+    private void Start()
+    {
+        setSectionInvisible();
     }
 
     private void continueOnClicked()
@@ -50,15 +57,28 @@ public class UIController : MonoBehaviour
     }
     
     //typewriter effect
-    public IEnumerator setText(string text)
+    private IEnumerator setText(string text, Label label)
     {
         string currentText = "";
 
         for (int i = 0; i < text.Length + 1; i++)
         {
             currentText = text.Substring(0, i);
-            labelText.text = currentText;
+            label.text = currentText;
             yield return new WaitForSeconds(typingSpeed);
         }
     }
+    
+    public void setTitle(string title)
+    {
+        setSectionVisible();
+        
+        StartCoroutine(setText(title, nameText));
+    }
+
+    public void setDesc(string desc)
+    {
+        StartCoroutine(setText(desc, descText));
+    }
+
 }

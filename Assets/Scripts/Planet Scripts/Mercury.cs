@@ -14,6 +14,9 @@ public class Mercury : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        uiController.setText(infoSO.planetFacts[1].factDescription);
+        uiController.setTitle(infoSO.name);
+        Debug.Log(infoSO.name);
+        uiController.setDesc(infoSO.planetFacts[1].factDescription);
+        Debug.Log(infoSO.planetFacts[1].factDescription);
     }
 }

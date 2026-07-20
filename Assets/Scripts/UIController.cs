@@ -33,8 +33,6 @@ public class UIController : MonoBehaviour
 
     private void continueOnClicked()
     {
-        Debug.Log("clicked");
-        
         continueButton.visible = false;
         continueButton.SetEnabled(false);
         
@@ -45,6 +43,9 @@ public class UIController : MonoBehaviour
     {
         bottom.visible = true;
         bottom.SetEnabled(true);
+        
+        continueButton.visible = true;
+        continueButton.SetEnabled(true);
     }
     
     private void setSectionInvisible()

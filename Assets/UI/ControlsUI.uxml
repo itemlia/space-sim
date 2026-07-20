@@ -1,8 +1,8 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
     <Style src="project://database/Assets/UI/UI_Stylesheet.uss?fileID=7433441132597879392&amp;guid=b252dc3fcadca744ebcd500b9a137594&amp;type=3#UI_Stylesheet"/>
     <ui:VisualElement name="root" style="flex-grow: 1; justify-content: center; align-items: center;">
-        <ui:Label text="Controls" name="title" class="standard-text" style="color: rgb(255, 255, 255); font-size: 30px; -unity-font-style: bold;"/>
-        <ui:Label text="WASD/Left Joystick - move&#10;Mouse/Right Joystick - move camera&#10;P/Esc/East Button - pause&#10;" name="controls" class="standard-text" style="-unity-font-definition: url(&quot;project://database/Assets/UI/VCR_OSD_MONO_1.001.ttf?fileID=12800000&amp;guid=7955b5522ef71cf42a87d8130ed962c7&amp;type=3#VCR_OSD_MONO_1.001&quot;); color: rgb(255, 255, 255); -unity-text-align: upper-center; -unity-font-style: normal; font-size: 22px;"/>
-        <ui:Button text="Start" name="start" class="button"/>
+        <ui:Label text="Controls" name="title" class="standard-text" style="color: rgb(255, 255, 255); font-size: 30px; -unity-font-style: bold; -unity-text-auto-size: best-fit 10px 100px;"/>
+        <ui:Label text="WASD/Left Joystick - move&#10;Mouse/Right Joystick - move camera&#10;P/Esc/East Button - pause&#10;" name="controls" class="standard-text" style="-unity-font-definition: url(&quot;project://database/Assets/UI/VCR_OSD_MONO_1.001.ttf?fileID=12800000&amp;guid=7955b5522ef71cf42a87d8130ed962c7&amp;type=3#VCR_OSD_MONO_1.001&quot;); color: rgb(255, 255, 255); -unity-text-align: upper-center; -unity-font-style: normal; font-size: 22px; -unity-text-auto-size: best-fit 10px 100px;"/>
+        <ui:Button text="Start" name="start" class="button" style="-unity-text-auto-size: best-fit 10px 100px;"/>
     </ui:VisualElement>
 </ui:UXML>

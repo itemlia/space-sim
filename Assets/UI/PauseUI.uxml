@@ -1,15 +1,15 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
     <Style src="project://database/Assets/UI/UI_Stylesheet.uss?fileID=7433441132597879392&amp;guid=b252dc3fcadca744ebcd500b9a137594&amp;type=3#UI_Stylesheet"/>
-    <ui:VisualElement name="root" style="flex-grow: 1; justify-content: center; align-items: center; flex-direction: column; align-content: center; align-self: center;">
-        <ui:VisualElement style="flex-grow: 1; align-items: center; background-image: url(&quot;project://database/Assets/UI/Assets/BackgroundBox.png?fileID=2800000&amp;guid=5cc54c566d76bb84b9ecd6a648b8188b&amp;type=3#BackgroundBox&quot;); align-self: center; justify-content: center; align-content: center; width: 643px; height: 100%;">
-            <ui:Label text="Paused" name="paused" class="standard-text" style="color: rgb(255, 255, 255); height: 68px; font-size: 35px;"/>
-            <ui:VisualElement style="flex-grow: 1; flex-direction: row; align-items: center; align-self: center; align-content: center; justify-content: space-between; width: 756px;">
-                <ui:VisualElement style="flex-grow: 1; align-items: flex-end; align-self: center; align-content: center; justify-content: space-around; flex-direction: column; -unity-font-definition: url(&quot;project://database/Assets/Other/lucida-sans/LSANS.TTF?fileID=12800000&amp;guid=ecb818e03475f0746ba7f5a1ef4924f5&amp;type=3#LSANS&quot;); height: 87px;">
-                    <ui:Button text="Play&#10;" name="play" class="button" style="width: 50%; height: 34px;"/>
-                    <ui:Button text="Quit" name="quit" class="button" style="width: 50%;"/>
+    <ui:VisualElement name="root" style="flex-grow: 1; justify-content: center; align-items: center; flex-direction: row; align-content: center; align-self: center; width: 463px;">
+        <ui:VisualElement style="flex-grow: 1; align-items: center; background-image: url(&quot;project://database/Assets/UI/Assets/BackgroundBox.png?fileID=2800000&amp;guid=5cc54c566d76bb84b9ecd6a648b8188b&amp;type=3#BackgroundBox&quot;); align-self: center; justify-content: center; align-content: center; width: 100%; height: 50%; flex-direction: column;">
+            <ui:Label text="Paused" name="paused" class="standard-text" style="color: rgb(255, 255, 255); height: 68px; font-size: 35px; -unity-text-auto-size: best-fit 10px 60px; -unity-font-style: normal; border-top-width: -43px; top: 32%;"/>
+            <ui:VisualElement style="flex-grow: 1; flex-direction: row; align-items: center; align-self: center; align-content: center; justify-content: space-between; width: 499px;">
+                <ui:VisualElement style="flex-grow: 1; align-items: flex-end; align-self: center; align-content: center; justify-content: space-around; flex-direction: column; -unity-font-definition: url(&quot;project://database/Assets/Other/lucida-sans/LSANS.TTF?fileID=12800000&amp;guid=ecb818e03475f0746ba7f5a1ef4924f5&amp;type=3#LSANS&quot;);">
+                    <ui:Button text="Play&#10;" name="play" class="button" style="width: 50%; height: 34px; -unity-text-auto-size: best-fit 10px 100px;"/>
+                    <ui:Button text="Quit" name="quit" class="button" style="width: 50%; -unity-text-auto-size: best-fit 10px 100px; height: 33px;"/>
                 </ui:VisualElement>
-                <ui:VisualElement style="flex-grow: 1; justify-content: center; align-items: flex-start; align-self: center; align-content: center; height: 61px;">
-                    <ui:Label text="WASD/Left Joystick - move&#10;Mouse/Right Joystick - move camera&#10;P/Esc/East Button - pause&#10;" style="-unity-font-definition: url(&quot;project://database/Assets/UI/VCR_OSD_MONO_1.001.ttf?fileID=12800000&amp;guid=7955b5522ef71cf42a87d8130ed962c7&amp;type=3#VCR_OSD_MONO_1.001&quot;); -unity-font-style: bold; height: 63px; width: 118px; color: rgb(255, 255, 255);"/>
+                <ui:VisualElement style="flex-grow: 1; justify-content: center; align-items: flex-start; align-self: center; align-content: center;">
+                    <ui:Label text="WASD/Left Joystick - move&#10;Mouse/Right Joystick - move camera&#10;P/Esc/East Button - pause&#10;" style="-unity-font-definition: url(&quot;project://database/Assets/UI/VCR_OSD_MONO_1.001.ttf?fileID=12800000&amp;guid=7955b5522ef71cf42a87d8130ed962c7&amp;type=3#VCR_OSD_MONO_1.001&quot;); -unity-font-style: bold; height: 63px; width: 257px; color: rgb(255, 255, 255); text-overflow: ellipsis; -unity-text-auto-size: best-fit 10px 100px;"/>
                 </ui:VisualElement>
             </ui:VisualElement>
         </ui:VisualElement>

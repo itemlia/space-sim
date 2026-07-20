@@ -13,6 +13,7 @@ public class PlayerController : MonoBehaviour
    
    [Header("components")]
    [SerializeField] private Rigidbody rb;
+   [SerializeField] private PauseUI pauseUI;
    
    [Header("camera variables")]
    [SerializeField] private Transform cameraTransform;
@@ -49,7 +50,11 @@ public class PlayerController : MonoBehaviour
       actionMap.PlayerController.MoveDown.canceled += Handle_MoveDownCanceled;
       actionMap.PlayerController.Sprint.performed += Handle_SprintPerformed;
       actionMap.PlayerController.Sprint.canceled += Handle_SprintCanceled;
+
+      actionMap.PlayerController.Pause.performed += Handle_PausePerformed;
+      actionMap.PlayerController.Pause.canceled += Handle_PauseCanceled;
    }
+
 
    private void OnDisable()
    {
@@ -108,6 +113,13 @@ public class PlayerController : MonoBehaviour
       movingDown = false;
    } 
 
+   private void Handle_PausePerformed(InputAction.CallbackContext obj)
+   {
+      pauseUI.setPaused();
+   }
+
+   private void Handle_PauseCanceled(InputAction.CallbackContext obj) {}
+   
    private void Start()
    {
       Cursor.lockState = CursorLockMode.Locked;

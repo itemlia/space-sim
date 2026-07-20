@@ -1,8 +1,6 @@
 :root {
 }
 
-
-
 .page {
 }
 
@@ -21,4 +19,42 @@
     width: 15%;
     align-items: stretch;
     align-self: center;
+    border-left-color: rgba(0, 0, 0, 0);
+    border-right-color: rgba(0, 0, 0, 0);
+    border-top-color: rgba(0, 0, 0, 0);
+    border-bottom-color: rgba(0, 0, 0, 0);
+    background-image: url("project://database/Assets/UI/Assets/ButtonImg.png?fileID=2800000&guid=954d7b1ea3943254b96a15ad0142c2e2&type=3#ButtonImg");
+    color: rgb(255, 255, 255);
+}
+
+
+
+.button:hover {
+    -unity-font-definition: url("project://database/Assets/UI/VCR_OSD_MONO_1.001.ttf?fileID=12800000&guid=7955b5522ef71cf42a87d8130ed962c7&type=3#VCR_OSD_MONO_1.001");
+    -unity-text-align: upper-center;
+    width: 15%;
+    align-items: stretch;
+    align-self: center;
+    scale: 1.1 1.1 1.1;
+    transition-duration: 0.3s;
+    transition-timing-function: ease-in-out;
+    border-left-color: rgba(0, 0, 0, 0);
+    border-right-color: rgba(0, 0, 0, 0);
+    border-top-color: rgba(0, 0, 0, 0);
+    border-bottom-color: rgba(0, 0, 0, 0);
+}
+
+.button:active {
+    -unity-font-definition: url("project://database/Assets/UI/VCR_OSD_MONO_1.001.ttf?fileID=12800000&guid=7955b5522ef71cf42a87d8130ed962c7&type=3#VCR_OSD_MONO_1.001");
+    -unity-text-align: upper-center;
+    width: 15%;
+    align-items: stretch;
+    align-self: center;
+    scale: 1.1 1.1 1.1;
+    transition-duration: 0.3s;
+    transition-timing-function: ease-in-out;
+    border-left-color: rgba(0, 0, 0, 0);
+    border-right-color: rgba(0, 0, 0, 0);
+    border-top-color: rgba(0, 0, 0, 0);
+    border-bottom-color: rgba(0, 0, 0, 0);
 }

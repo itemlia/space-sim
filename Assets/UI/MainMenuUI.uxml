@@ -1,0 +1,10 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/UI_Stylesheet.uss?fileID=7433441132597879392&amp;guid=b252dc3fcadca744ebcd500b9a137594&amp;type=3#UI_Stylesheet"/>
+    <ui:VisualElement name="root" style="flex-grow: 1; justify-content: center; align-items: center;">
+        <ui:Label text="solar system sim&#10;" name="title" class="standard-text" style="color: rgb(255, 255, 255); -unity-font-style: normal;"/>
+        <ui:Button text="start&#10;" name="play" class="button" style="height: 32px;"/>
+        <ui:Button text="controls" name="controls" class="button"/>
+        <ui:Button text="quit" name="quit" class="button"/>
+    </ui:VisualElement>
+    <ui:Label text="planet textures from solarsystemscope.com, font from DaFont, eveything else by me!! :)" name="credits" style="-unity-font-definition: url(&quot;project://database/Assets/UI/VCR_OSD_MONO_1.001.ttf?fileID=12800000&amp;guid=7955b5522ef71cf42a87d8130ed962c7&amp;type=3#VCR_OSD_MONO_1.001&quot;); font-size: 8px; color: rgb(255, 255, 255); -unity-text-align: upper-center;"/>
+</ui:UXML>

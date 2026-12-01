@@ -202,8 +202,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 22028495ed24d914caa8e7f89dbe1f3d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetScript
-  infoSO: {fileID: 0}
-  uiController: {fileID: 0}
+  infoSO: {fileID: 11400000, guid: f7078f9759d4c50458228af8968cf843, type: 2}
+  uiController: {fileID: 1228607620}
 --- !u!135 &134893385
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -899,8 +899,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 22028495ed24d914caa8e7f89dbe1f3d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetScript
-  infoSO: {fileID: 0}
-  uiController: {fileID: 0}
+  infoSO: {fileID: 11400000, guid: 5c6d35f902c32ca449daa9a523b5f55f, type: 2}
+  uiController: {fileID: 1228607620}
 --- !u!135 &360438101
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -1048,8 +1048,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 22028495ed24d914caa8e7f89dbe1f3d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetScript
-  infoSO: {fileID: 0}
-  uiController: {fileID: 0}
+  infoSO: {fileID: 11400000, guid: b813ef1f86ffe2a418357563d848eb13, type: 2}
+  uiController: {fileID: 1228607620}
 --- !u!135 &389036506
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -1572,8 +1572,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 22028495ed24d914caa8e7f89dbe1f3d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetScript
-  infoSO: {fileID: 0}
-  uiController: {fileID: 0}
+  infoSO: {fileID: 11400000, guid: d787f509023ea844991db9f6cc04f689, type: 2}
+  uiController: {fileID: 1228607620}
 --- !u!1 &503695281
 GameObject:
   m_ObjectHideFlags: 0
@@ -2304,7 +2304,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 22028495ed24d914caa8e7f89dbe1f3d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetScript
-  infoSO: {fileID: 0}
+  infoSO: {fileID: 11400000, guid: 5d8dcb876cb2f994eb371895d6d3061c, type: 2}
   uiController: {fileID: 1228607620}
 --- !u!135 &804694437
 SphereCollider:
@@ -3563,8 +3563,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 22028495ed24d914caa8e7f89dbe1f3d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetScript
-  infoSO: {fileID: 0}
-  uiController: {fileID: 0}
+  infoSO: {fileID: 11400000, guid: 0c637514e1917bd4f95f5b51655bcf4f, type: 2}
+  uiController: {fileID: 1228607620}
 --- !u!135 &1502773091
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -3861,8 +3861,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 22028495ed24d914caa8e7f89dbe1f3d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetScript
-  infoSO: {fileID: 0}
-  uiController: {fileID: 0}
+  infoSO: {fileID: 11400000, guid: 8b945dad560cee24d88ba1ce4897a080, type: 2}
+  uiController: {fileID: 1228607620}
 --- !u!135 &1810327582
 SphereCollider:
   m_ObjectHideFlags: 0

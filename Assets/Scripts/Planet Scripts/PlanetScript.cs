@@ -16,7 +16,9 @@ public class PlanetScript : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
+        int rand = Random.Range(0, infoSO.planetFacts.Count);
+        
         uiController.setTitle(infoSO.name);
-        uiController.setDesc(infoSO.planetFacts[Random.Range(0, infoSO.planetFacts.Count)].factDescription);
+        uiController.setDesc(infoSO.planetFacts[rand].factDescription);
     }
 }

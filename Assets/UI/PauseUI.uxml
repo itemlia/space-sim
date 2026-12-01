@@ -9,7 +9,7 @@
                     <ui:Button text="Quit" name="quit" class="button" style="width: 50%; -unity-text-auto-size: best-fit 10px 100px; height: 33px;"/>
                 </ui:VisualElement>
                 <ui:VisualElement style="flex-grow: 1; justify-content: center; align-items: flex-start; align-self: center; align-content: center;">
-                    <ui:Label text="WASD/Left Joystick - move&#10;Mouse/Right Joystick - move camera&#10;P/Esc/East Button - pause&#10;" style="-unity-font-definition: url(&quot;project://database/Assets/UI/VCR_OSD_MONO_1.001.ttf?fileID=12800000&amp;guid=7955b5522ef71cf42a87d8130ed962c7&amp;type=3#VCR_OSD_MONO_1.001&quot;); -unity-font-style: bold; height: 63px; width: 257px; color: rgb(255, 255, 255); text-overflow: ellipsis; -unity-text-auto-size: best-fit 10px 100px;"/>
+                    <ui:Label text="WASD/Left Joystick - move&#10;Mouse/Right Joystick - move camera&#10;P/Esc/East Button - pause&#10;Q - sprint&#10;" style="-unity-font-definition: url(&quot;project://database/Assets/UI/VCR_OSD_MONO_1.001.ttf?fileID=12800000&amp;guid=7955b5522ef71cf42a87d8130ed962c7&amp;type=3#VCR_OSD_MONO_1.001&quot;); -unity-font-style: bold; height: 63px; width: 257px; color: rgb(255, 255, 255); text-overflow: ellipsis; -unity-text-auto-size: best-fit 10px 100px;"/>
                 </ui:VisualElement>
             </ui:VisualElement>
         </ui:VisualElement>

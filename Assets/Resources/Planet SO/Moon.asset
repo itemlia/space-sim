@@ -12,7 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 05b1589895c82824b8ab9f518443d63b, type: 3}
   m_Name: Moon
   m_EditorClassIdentifier: Assembly-CSharp::PlanetInfo
-  planetName: Moon
+  planetName: The Moon
   planetFacts:
   - factNumber: 1
-    factDescription: The moon is roughly 1/4 of Earth's size
+    factDescription: The Moon is roughly 1/3 of Earth's size
+  - factNumber: 2
+    factDescription: The Moon is slowly moving away from Earth. It gets about an
+      inch further away each year
+  - factNumber: 3
+    factDescription: In 2008 it was discovered that the Moon does have water on the
+      surface

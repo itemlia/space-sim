@@ -17,3 +17,9 @@ MonoBehaviour:
   - factNumber: 1
     factDescription: The planet named after the Roman god of war. Mars is the Roman
       version of the Greek god Ares
+  - factNumber: 2
+    factDescription: Mars is the second smallest planet in the solar systems - after
+      Mercury
+  - factNumber: 3
+    factDescription: Mars is cold and desert-like, with a thin atmosphere that is
+      made up mostly of carbon dioxide!

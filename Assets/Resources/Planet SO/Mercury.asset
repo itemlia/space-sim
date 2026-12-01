@@ -20,3 +20,8 @@ MonoBehaviour:
   - factNumber: 2
     factDescription: Shares a name with a metal most known for being liquid at room
       temperature.
+  - factNumber: 3
+    factDescription: Mercury orbits the sun in just 88 days!
+  - factNumber: 4
+    factDescription: "Mercury has incredible temperature fluctuations, from lows
+      of -180\xB0C at night and highs of 430\xB0C during the  day!"

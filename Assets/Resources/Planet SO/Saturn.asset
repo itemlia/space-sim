@@ -17,3 +17,9 @@ MonoBehaviour:
   - factNumber: 1
     factDescription: 'The planet is named after the Roman god of agriculture and
       wealth, Jupiter''s father. Also known as the Greek titan Kronos. '
+  - factNumber: 2
+    factDescription: 'One day on Saturn only takes 10.7 hours, which is the second
+      shortest day in our solar system '
+  - factNumber: 3
+    factDescription: 'Saturn has 274 confirmed moons in its orbit, the most of any
+      other planet in our solar system '

@@ -18,3 +18,9 @@ MonoBehaviour:
     factDescription: 'Our planet!
 
 '
+  - factNumber: 2
+    factDescription: All the other planets in our solar system could fit between
+      Earth and the Moon!
+  - factNumber: 3
+    factDescription: Earth is the only known planet with liquid surface oceans and
+      life!

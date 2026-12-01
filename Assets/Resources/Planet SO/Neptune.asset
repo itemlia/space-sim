@@ -17,3 +17,9 @@ MonoBehaviour:
   - factNumber: 1
     factDescription: 'Neptune gets it''s name from the Roman god of the sea, who
       in many know by his Greek name: Poseiden.'
+  - factNumber: 2
+    factDescription: The sunlight on Neptune is roughly 900 times fainter than on
+      Earth
+  - factNumber: 3
+    factDescription: One orbit on Neptune takes around 165 Earth years, and one planetary
+      rotation takes roughly 16 hours.

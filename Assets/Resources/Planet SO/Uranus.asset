@@ -17,3 +17,10 @@ MonoBehaviour:
   - factNumber: 1
     factDescription: The only planet named after a Greek figure, as opposed to Roman,
       Uranus gets it's name from the Greek god of the Sky.
+  - factNumber: 2
+    factDescription: Uranus is seen as a cyan colour due to the methane in its hydrogen
+      and helium rich atmosphere absorbing red sunlight and reflecting blue/green
+      hues
+  - factNumber: 3
+    factDescription: "Uranus is the coldest planet in the solar system with minimum
+      temperatures of around -224\xB0C"

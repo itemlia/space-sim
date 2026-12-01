@@ -16,3 +16,12 @@ MonoBehaviour:
   planetFacts:
   - factNumber: 1
     factDescription: The center of our solar system.
+  - factNumber: 2
+    factDescription: The Sun is 4.6 billion years old, roughly halfway through it's
+      lifespan!
+  - factNumber: 3
+    factDescription: The Sun is a yellow dwarf star that will expand into a red giant
+      in about 5 billion years.
+  - factNumber: 4
+    factDescription: "The core of the Sun reachers around 15 million\xB0C with the
+      surface sittin at around 6000\xB0C "

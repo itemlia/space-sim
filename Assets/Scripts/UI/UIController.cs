@@ -6,6 +6,7 @@ using Cursor = UnityEngine.Cursor;
 public class UIController : MonoBehaviour
 {
     [SerializeField] private UIDocument uiDoc;
+    [SerializeField] private AudioSource audioSource;
     private VisualElement root;
     private VisualElement bottom;
     private Label nameText;
@@ -14,6 +15,7 @@ public class UIController : MonoBehaviour
 
     [Header("variables")] 
     [SerializeField] private float typingSpeed;
+ 
     private void Awake()
     {
         uiDoc = GetComponent<UIDocument>();
@@ -62,6 +64,11 @@ public class UIController : MonoBehaviour
     //typewriter effect
     private IEnumerator setText(string text, Label label)
     {
+        if (audioSource.clip.name == "typing")
+        {
+            audioSource.Play();
+        }
+        
         string currentText = "";
 
         for (int i = 0; i < text.Length + 1; i++)
@@ -69,7 +76,13 @@ public class UIController : MonoBehaviour
             currentText = text.Substring(0, i);
             label.text = currentText;
             yield return new WaitForSeconds(typingSpeed);
+
+            if (i == text.Length + 1) 
+            {
+                audioSource.Stop();
+            }
         }
+        
     }
     
     public void setTitle(string title)
